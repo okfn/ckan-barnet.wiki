@@ -69,7 +69,7 @@ vagrant@vagrant-centos62$ sudo ls
 
 <pre>
 vagrant@vagrant-centos62$ mkdir .ssh
-vagrant@vagrant-centos62$ curl -k https://raw.github.com/mitchellh/vagrant/master/keys/vagrant.pub > .ssh/authorized_keys
+vagrant@vagrant-centos62$ curl -k https://raw.githubusercontent.com/mitchellh/vagrant/master/keys/vagrant.pub > .ssh/authorized_keys
 vagrant@vagrant-centos62$ chmod 0700 .ssh
 vagrant@vagrant-centos62$ chmod 0600 .ssh/authorized_keys
 </pre>
