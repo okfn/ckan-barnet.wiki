@@ -29,7 +29,7 @@ root@vagrant-centos62$ netstat -tulpn | grep :22
 6. Setup port forwarding in virtualbox. Shutdown the vm and from a host shell do:
 
 <pre>
-you@host$ VBoxManage modifyvm "vagrant-centos62" --natpf1 "guestssh,tcp,,2222,,22"
+you@host$ VBoxManage modifyvm "vagrant-centos62-32" --natpf1 "guestssh,tcp,,2222,,22"
 </pre>
 
 7. Now you can ssh into the vm from a host shell:
